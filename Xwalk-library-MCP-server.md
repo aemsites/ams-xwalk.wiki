@@ -1,0 +1,1 @@
+- Create a MCP server (building off the DA one) or other solution that can automatically create a block library for UE use, based off our custom project block code (priority 2)
