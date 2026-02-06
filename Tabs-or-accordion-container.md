@@ -12,3 +12,13 @@ Screenshots in case it gets taken down:
 <img width="1461" height="564" alt="image" src="https://github.com/user-attachments/assets/4fc0c32d-f056-4646-8b74-d5dd57934e95" />
 
 <img width="666" height="1441" alt="image" src="https://github.com/user-attachments/assets/e594e589-9679-4287-ae44-9a1d4ef03c8b" />
+
+### Another version of the same
+This version uses a separate tab-heading block so that the heading is content and not metadata. It looks like you only need to set "category" in the first section?
+https://main--ups-dev--aemsites.aem.page/us/en/drafts/test-div/nested-tabs?martech=off
+https://github.com/aemsites/ups/pull/922/changes
+
+<img width="684" height="1369" alt="image" src="https://github.com/user-attachments/assets/0ffbe680-4b4d-4248-960c-422063090fed" />
+
+
+
