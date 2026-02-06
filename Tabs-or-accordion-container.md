@@ -21,4 +21,10 @@ https://github.com/aemsites/ups/pull/922/changes
 <img width="684" height="1369" alt="image" src="https://github.com/user-attachments/assets/0ffbe680-4b4d-4248-960c-422063090fed" />
 
 
+This page has a special "content" as well as the category=horizontal authored on all 4 of the tab sections.
+https://www.ups.com/us/en/healthcare/solutions/coldchain
+<img width="654" height="205" alt="image" src="https://github.com/user-attachments/assets/96729012-9fc1-4c66-9ff1-bc4881d435d8" />
+
+
+
 
