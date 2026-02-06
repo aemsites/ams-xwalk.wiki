@@ -25,6 +25,7 @@ This page has a special "content" as well as the category=horizontal authored on
 https://www.ups.com/us/en/healthcare/solutions/coldchain
 <img width="654" height="205" alt="image" src="https://github.com/user-attachments/assets/96729012-9fc1-4c66-9ff1-bc4881d435d8" />
 
+<img width="907" height="753" alt="image" src="https://github.com/user-attachments/assets/8e216c35-1d72-4ce6-a9f2-df6622fbe74c" />
 
 
 
