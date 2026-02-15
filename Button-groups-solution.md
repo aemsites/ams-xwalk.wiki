@@ -4,7 +4,8 @@ This can also be a block party submission.
 - when there are (at least) 2 buttons as siblings, they want them to flex/be next to each other when the container is wide enough.
 - These buttons often include small text on top (like IDFC) or below (like SlingTV) the button for "disclaimer text". That text should be included as if it is part of the button, if it exists. There may be a mix of button only AND button with disclaimer text as siblings, and they should be included in the flex group.
 
-<img width="577" height="118" alt="image" src="https://github.com/user-attachments/assets/c2f13ce7-25a8-4680-8535-eb8739c99831" />
+<img width="969" height="601" alt="image" src="https://github.com/user-attachments/assets/84e47e6e-1f60-4ec7-84ad-0dea03e9ecea" />
+
 
 - The disclaimer text might also be a link (like to a modal), which actually makes it a button too.
 
