@@ -9,6 +9,8 @@ This can also be a block party submission.
 - The disclaimer text might also be a link (like to a modal), which actually makes it a button too.
 
 <img width="389" height="118" alt="image" src="https://github.com/user-attachments/assets/fdf4c3ca-bc4a-4ae2-af7d-4998b0356d49" />
+<img width="689" height="209" alt="image" src="https://github.com/user-attachments/assets/2a43dc3c-f459-4600-9176-ca8c25840c49" />
+
 
 - This should be authorable via the default text block/default text content, so the solution works for traditional document authoring as well as with the UE.
 
