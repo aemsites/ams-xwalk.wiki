@@ -7,5 +7,5 @@ This can also be a block party submission.
 - This should be authorable via the default text block/default text content, so the solution works for traditional document authoring as well as with the UE.
 
 ### Some example solutions
-- For Sling, we put disclaimer text/link in subscript and made rules for when a `P > su`b or `a > p > sub` was the sibling of a .button-container.
+- For Sling, we put disclaimer text/link in subscript and made rules for when a `P > sub` or `a > p > sub` was the sibling of a .button-container.
 - For IDFC, they were not linking their disclaimer text, so we made a rule to make both the button and the text as a superscript if we wanted to group them (then added overriding CSS to undo the button text as superscript style).
