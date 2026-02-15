@@ -3,6 +3,8 @@ This can also be a block party submission.
 ### Customers often have these use cases:
 - when there are (at least) 2 buttons as siblings, they want them to flex/be next to each other when the container is wide enough.
 - These buttons often include small text on top (like IDFC) or below (like SlingTV) the button for "disclaimer text". That text should be included as if it is part of the button, if it exists. There may be a mix of button only AND button with disclaimer text as siblings, and they should be included in the flex group.
+<img width="389" height="118" alt="image" src="https://github.com/user-attachments/assets/fdf4c3ca-bc4a-4ae2-af7d-4998b0356d49" />
+
 - The disclaimer text might also be a link (like to a modal), which actually makes it a button too.
 - This should be authorable via the default text block/default text content, so the solution works for traditional document authoring as well as with the UE.
 
