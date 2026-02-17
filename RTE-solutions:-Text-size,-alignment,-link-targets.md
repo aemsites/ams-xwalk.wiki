@@ -1,6 +1,11 @@
-- Create a Xwalk component or solution to better meet customer RTE expectations; links with analytics tracking, link targets (open in new tab, creating anchors), more/better button options and button grouping (priority 1).
+## Problem
+Due to the use of markdown, there's no notion of a SPAN element in Edge Delivery Services. Customers are used to being able to choose colors or sizes from a Rick Text Editor dropdown in literally every other CMS out there.
 
 I've considered implementing a system for adding attributes to elements and links, but haven't thought the performance or authoring complexity implications 100%.
+
+## Success criteria
+
+- Create a Xwalk component or solution to better meet customer RTE expectations; links with analytics tracking, link targets (open in new tab, creating anchors), more/better button options and button grouping (priority 1).
 
 This can be an 'innovation project', specifically to use for import scripts. The system we come up with should be able to be potentially mapped to a customer's existing content, so we need to consider how we name everything.
 
