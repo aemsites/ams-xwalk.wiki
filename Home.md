@@ -11,8 +11,8 @@ TODO: Assign a site for each person.
 | ---------------------------------- | -------- | -------- | ----- |
 | https://github.com/aemsites/poc-mh | Matt H   |          |       |
 | https://github.com/aemsites/poc-ro | Ross O   |          |       |
-| https://github.com/aemsites/poc-ba | Bogdan A |          |       |
-| https://github.com/aemsites/poc-ip | Iustin P |          |       |
+| https://github.com/aemsites/poc-ba | Bogdan A |          |   Xwalk access    |
+| https://github.com/aemsites/poc-ip | Iustin P |          |   Xwalk access    |
 | https://github.com/aemsites/poc-st | Swapna T |          |       |
 | https://github.com/aemsites/poc-tm | Tyler M  |          |       |
 | https://github.com/aemsites/poc-jb | Josh B   |          |       |
