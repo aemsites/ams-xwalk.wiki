@@ -1,7 +1,14 @@
+## Problem (WIP)
+
 Both WB and IDFC projects use the Tabs AEM component the way it was designed -- as a set of containers that can contain other components.
 When moving to EDS via Xwalk, this is a "no no" because we don't do nested blocks. So we need a solid solution for this (and also for accordion uses, which is also a set of containers in AEM 6.5).
 
-I found something interesting in the aemsites/ups repo (see tabs + card usage at https://www.ups.com/us/en/healthcare/solutions/coldchain).
+
+## Acceptance criteria
+
+See what I did for IDFC (https://github.com/aemsites/idfc/pull/629/changes touches on some of the changes).
+
+I also found a similar Tabs-only solution in the aemsites/ups repo (see tabs + card usage at https://www.ups.com/us/en/healthcare/solutions/coldchain).
 They added "nested tabs" via a tab-section in this PR https://github.com/aemsites/ups/pull/578/changes
 
 Draft page: https://main--ups-dev-da--aemsites.aem.live/us/en/drafts/divyanshu/nested-tabs?martech=off
