@@ -1,7 +1,9 @@
 This can also be a block-party submission.
 
-In a couple projects, customers want to replace traditional UL > LI bullets with icons (such as a checkbox, arrow, etc).
+## Problem
+In a couple projects, customers wanted to replace traditional UL > LI bullets with icons (such as a checkbox, arrow, etc).
 
+## Acceptance criteria
 - if an LI starts with an icon, then replace list-style bullet with that icon.
 - The text should not appear under the icon when wrapping (just like regular bullet uses).
 
