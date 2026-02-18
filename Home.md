@@ -7,16 +7,18 @@ These were set up from https://github.com/adobe-rnd/aem-block-collection-xwalk (
 TODO: Assign a site for each person.
 
 
-| repo addresses                     | Dev name | Site URL | Notes |
-| ---------------------------------- | -------- | -------- | ----- |
-| https://github.com/aemsites/poc-mh | Matt H   |          |       |
-| https://github.com/aemsites/poc-ro | Ross O   |          |       |
-| https://github.com/aemsites/poc-ba | Bogdan A |          |   Xwalk access    |
-| https://github.com/aemsites/poc-ip | Iustin P |          |   Xwalk access    |
-| https://github.com/aemsites/poc-st | Swapna T |          |       |
-| https://github.com/aemsites/poc-tm | Tyler M  |          |       |
-| https://github.com/aemsites/poc-jb | Josh B   |          |       |
-| https://github.com/aemsites/poc-er | Evan R   |          |       |
-| https://github.com/aemsites/poc-el | Elena L  |          |       |
-| https://github.com/aemsites/poc-df | Dave F |          |   Xwalk access    |
+
+| repo addresses                     | Dev name | Site URL                                                                     | Type  | Notes                                                                           |
+| ---------------------------------- | -------- | ---------------------------------------------------------------------------- | ----- | ------------------------------------------------------------------------------- |
+| https://github.com/aemsites/poc-mh | Matt H   | [https://www.royalnavy.mod.uk/careers](https://www.royalnavy.mod.uk/careers) | Xwalk | Only careers. 300 pgs                                                           |
+| https://github.com/aemsites/poc-ro | Ross O   | recruitment.raf.mod.uk                                                       | Xwalk | 154 pages                                                                       |
+| https://github.com/aemsites/poc-st | Swapna T | jobs.army.mod.uk                                                             | xwalk | 610 pgs.                                                                        |
+| https://github.com/aemsites/poc-tm | Tyler M  | zelis.com                                                                    | DA    | https://www.zelis.com/sitemap_index.xml around 400 URLs. WP, lottie animations. |
+| https://github.com/aemsites/poc-jb | Josh B   | nationwide.co.uk                                                             | DA    | 508 pages                                                                       |
+| https://github.com/aemsites/poc-er | Evan R   | https://www.landrover-egypt.com/en                                           | DA    | 268 pages per https://www.landrover-egypt.com/en/sitemap.xml .                  |
+| https://github.com/aemsites/poc-ba | Bogdan A | vodafone.es                                                                  | Xwalk | commerce. 501 pages.                                                            |
+| https://github.com/aemsites/poc-ip | Iustin P | https://www.lowi.es/ vodafone                                                | xwalk | commerce. 437 pages.                                                            |
+| https://github.com/aemsites/poc-el | Elena L  | lumen.com<br>                                                                | DA    | 600 pages                                                                       |
+| https://github.com/aemsites/poc-df | dave     | [http://verdeyalife.com/](http://verdeyalife.com/)                           | Xwalk | 6 pages                                                                         |
+
 
