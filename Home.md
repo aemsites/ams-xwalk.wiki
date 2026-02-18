@@ -57,4 +57,5 @@ Iustin and Bogdan have access to Xwalk (https://wiki.corp.adobe.com/pages/viewpa
 <img width="1032" height="654" alt="image" src="https://github.com/user-attachments/assets/065adbd8-ac1d-4f89-81a4-75b6d0b230d2" />
 
 
-
+## Other resources
+TALEND api tester Chrome browser extension - https://chromewebstore.google.com/detail/talend-api-tester-free-ed/aejoelaoggembcahagimdiliamlcdmfm?hl=en-US&utm_source=ext_sidebar
