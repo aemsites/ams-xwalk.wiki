@@ -24,6 +24,7 @@ TODO: Assign a site for each person.
 
 ## Getting started
 Most people will need to start with this DA version, as Xwalk access has been limited.
+- If you don't already, request access to aemcoder.io via the aem-agent-experience-modernization-users Slack channel. This channel is also where you go for help.
 https://wiki.corp.adobe.com/display/AEMSites/Experience+Modernization+-+Getting+Started -- Start at number 2.
 https://wiki.corp.adobe.com/display/AEMSites/Experience+Modernization+Agent+-+Prompting+Guide - prompting guide
 
