@@ -31,7 +31,7 @@ Iustin and Bogdan:
 https://wiki.corp.adobe.com/pages/viewpage.action?pageId=3722554900
 
 ## Starting guidelines
-- Create issues first, even simple ones, like 'migrate the home page'.
+- Create issues first, even simple ones, like 'migrate the home page'. ALL YOU NEED IS THE HOMEPAGE FOR NOW.
 - Push up your content first, before doing a PR with the code. This way you can check page contents, and have a before-after link.
 - Then do a PR based on that (it will have a branch link which allows LH scores, people to review).
 - First PR can be reviewed by Dave and/or Charity so we can catch any larger issues.
