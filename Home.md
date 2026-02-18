@@ -25,8 +25,9 @@ Your DA authoring link will be https://da.live/#/aemsites/poc-XX .
 
 ## Getting started
 Most people will need to start with this DA version, as Xwalk access has been limited.
-- If you don't already, request access to aemcoder.io via the aem-agent-experience-modernization-users Slack channel. This channel is also where you go for help.
-https://wiki.corp.adobe.com/display/AEMSites/Experience+Modernization+-+Getting+Started -- Start at number 2.
+
+https://wiki.corp.adobe.com/display/AEMSites/Experience+Modernization+-+Getting+Started -- Start at number 2. (If you don't already have access, request access to aemcoder.io via the aem-agent-experience-modernization-users Slack channel. This channel is also where you go for help.)
+
 https://wiki.corp.adobe.com/display/AEMSites/Experience+Modernization+Agent+-+Prompting+Guide - prompting guide
 
 Iustin and Bogdan have access to Xwalk (https://wiki.corp.adobe.com/pages/viewpage.action?pageId=3722554900) but can start on DA.
