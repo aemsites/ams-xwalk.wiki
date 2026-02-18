@@ -28,8 +28,7 @@ Most people will need to start with this DA version, as Xwalk access has been li
 https://wiki.corp.adobe.com/display/AEMSites/Experience+Modernization+-+Getting+Started -- Start at number 2.
 https://wiki.corp.adobe.com/display/AEMSites/Experience+Modernization+Agent+-+Prompting+Guide - prompting guide
 
-Iustin and Bogdan:
-https://wiki.corp.adobe.com/pages/viewpage.action?pageId=3722554900
+Iustin and Bogdan have access to Xwalk (https://wiki.corp.adobe.com/pages/viewpage.action?pageId=3722554900) but can start on DA.
 
 ## Starting guidelines
 - Create issues first, even simple ones, like 'migrate the home page'. ALL YOU NEED IS THE HOMEPAGE FOR NOW.
