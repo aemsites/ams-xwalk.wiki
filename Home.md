@@ -22,3 +22,28 @@ TODO: Assign a site for each person.
 | https://github.com/aemsites/poc-df | dave     | [http://verdeyalife.com/](http://verdeyalife.com/)                           | Xwalk | 6 pages                                                                         |
 
 
+## Getting started
+Most people will need to start with this DA version, as Xwalk access has been limited.
+https://wiki.corp.adobe.com/display/AEMSites/Experience+Modernization+-+Getting+Started -- Start at number 2.
+
+Iustin and Bogdan:
+https://wiki.corp.adobe.com/pages/viewpage.action?pageId=3722554900
+
+## Starting guidelines
+- Create issues first, even simple ones, like 'migrate the home page'.
+- Push up your content first, before doing a PR with the code. This way you can check page contents, and have a before-after link.
+- Then do a PR based on that (it will have a branch link which allows LH scores, people to review).
+- First PR can be reviewed by Dave and/or Charity so we can catch any larger issues.
+- When bug issues are made, ExMod is aware of the issues, and you don't have to regurgitate everything as a prompt.
+- It can see screenshots and read all details in a ticket.
+
+
+### What to look for in reviews?
+- Check for missing content.
+- Check for CSS mobile-first breakpoints, and all code that belongs to each breakpoint is ONLY in that breakpoint. 
+- For JS, can a function reused or be extracted as utility?
+- If issues are found, the requester goes back to ExMod to remedy before committing again for another review.
+- After we have some pages done, we should be checking if "is this authorable"?
+
+
+
