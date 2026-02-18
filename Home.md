@@ -5,7 +5,7 @@ So that we can all contribute to better and faster site migrations, we can add i
 ## Practice repos for ExMod
 These were set up from https://github.com/adobe-rnd/aem-block-collection-xwalk (but the sites don't have to be Xwalk-based).
 
-Your DA authoring link will be https://da.live/#/aemsites/poc-XX .
+Your DA authoring link will be https://da.live/#/aemdemos/poc-XX .
 
 
 
