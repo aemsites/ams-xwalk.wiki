@@ -47,8 +47,13 @@ https://wiki.corp.adobe.com/pages/viewpage.action?pageId=3722554900
 - If issues are found, the requester goes back to ExMod to remedy before committing again for another review.
 - After we have some pages done, we should be checking if "is this authorable"?
 
-## Progress example -- Meet Kumar tried 3 sites home pages
+## Progress examples
+### Meet Kumar tried 3 sites home pages for DA
 
 <img width="911" height="690" alt="image" src="https://github.com/user-attachments/assets/b41cc49d-b3aa-4239-a0fc-a6270e7925da" />
+
+### Then he converted one to Xwalk
+<img width="1032" height="654" alt="image" src="https://github.com/user-attachments/assets/065adbd8-ac1d-4f89-81a4-75b6d0b230d2" />
+
 
 
