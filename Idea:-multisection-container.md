@@ -4,7 +4,7 @@ Both WB and IDFC projects use the Tabs AEM component the way it was designed -- 
 When moving to EDS via Xwalk, this is a "no no" because we don't do nested blocks. So we need a solid solution for this (and also for accordion uses, which is also a set of containers in AEM 6.5).
 
 
-## Acceptance criteria
+## Acceptance criteria - Charity working on
 
 See what I did for IDFC (https://github.com/aemsites/idfc/pull/629/changes touches on some of the changes).
 
