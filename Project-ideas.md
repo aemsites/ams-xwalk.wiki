@@ -1,1 +1,0 @@
-1 idea per child page
