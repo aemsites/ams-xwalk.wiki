@@ -17,8 +17,9 @@ Your DA authoring link will be https://da.live/#/aemdemos/poc-XX .
 | https://github.com/aemdemos/poc-tm | Tyler M  | zelis.com                                                                    | DA    | https://www.zelis.com/sitemap_index.xml around 400 URLs. WP, lottie animations. |
 | https://github.com/aemdemos/poc-jb | Josh B   | nationwide.co.uk                                                             | DA    | 508 pages                                                                       |
 | https://github.com/aemdemos/poc-er | Evan R   | https://www.landrover-egypt.com/en                                           | DA    | 268 pages per https://www.landrover-egypt.com/en/sitemap.xml .                  |
-| https://github.com/aemdemos/poc-ba | Bogdan A | vodafone.es                                                                  | Xwalk | commerce. 501 pages.                                                            |
-| https://github.com/aemdemos/poc-ip | Iustin P | https://www.lowi.es/ vodafone                                                | xwalk | commerce. 437 pages.                                                            |
+| https://github.com/aemdemos/poc-ba | Bogdan A | vodafone.es<br>https://www.aig.co.jp/sonpo                                                                  | Xwalk | commerce. 501 pages.                                                            |
+| https://github.com/aemdemos/poc-ip | Iustin P | https://www.lowi.es/ vodafone <br>https://www.americanhome.co.jp/
+                                                | xwalk | commerce. 437 pages.                                                            |
 | https://github.com/aemdemos/poc-el | Elena L  | lumen.com<br>                                                                | DA    | 600 pages                                                                       |
 | https://github.com/aemdemos/poc-df | dave     | [http://verdeyalife.com/](http://verdeyalife.com/)                           | Xwalk | 6 pages                                                                         |
 
