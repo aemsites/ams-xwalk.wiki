@@ -1,4 +1,4 @@
-(TODO: put the related package.json, eslintrc.js and related files in this repo from IDFC).
+(TODO: put the related package.json, eslintrc.js and related files in this repo from IDFC https://github.com/aemsites/idfc/pull/685).
 
 ## What was added
 - sonarJS v3 with devDependencies, using their default recommended rules by proxy (https://github.com/SonarSource/SonarJS/blob/master/packages/jsts/src/rules/README.md#eslint-rules)
