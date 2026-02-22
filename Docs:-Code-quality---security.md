@@ -11,7 +11,7 @@
 - These popular solutions are from reputable sources, they are free, and work with our existing ESLint. That means customers can take over the repos with assurance that the basic quality and security checks are being done along the way. They can choose to keep these solutions with no associated cost (or replace with their own solution).
 
 ## How we can use
-- While the sonarJS for ESLint plugin adds all findings to the "Problems" tab of your IDE like befor, you'll want to click on the funnel icon and click OFF "show warnings" and "show info" to reduce the noise. (the lesser findings will still show as green squiggles in the code, and be represented in the Problems number).
+- While the sonarJS for ESLint plugin adds all findings to the "Problems" tab of your IDE like befor, you'll want to click on the funnel icon and click OFF "show info" to reduce the noise. (the lesser findings will still show as green squiggles in the code, and be represented in the Problems number). As far as warnings go, we only need to be concerned with the CWE or OWASP ones right now.
 
 - And though links to SonarJS rules are shown in the problems tab, we don't have permission to view the contents; so I also recommend you install the IDE extension called "SonarQube".
 
