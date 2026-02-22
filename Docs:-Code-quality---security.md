@@ -17,6 +17,8 @@
 
 - This will create another tab called "SonarQube" where you will also want to click the funnel and click the "High severity" option for less noise.  However, the findings shown on the SonarQube tab ARE clickable and they give you a wonderful breakdown of the rule description, potential impacts, etc.
 
+- One thing I've noticed when you have the SonarQube extension installed is that the Problems tab and/or the SonarQube tab might suddenly stop showing problems on your active; it is like they are fighting with each other? So when that happens, I open up a different file and the switch back and I can see the problems again.
+
 ## Beware of false positives
 - So far it looks like all the high items have been good, but beware of the lesser severity items. The linting is only looking for some pattern matching but can't discern all use-cases. Double check that even simple updates/replacements don't break existing functionality. (e.g.,You might see 20 warnings for replacing "getAttribute" with "dataset", but 8 of those suggestions might break something.)
 
