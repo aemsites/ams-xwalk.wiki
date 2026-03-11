@@ -1,1 +1,0 @@
-moved to https://wiki.corp.adobe.com/display/MSTeam/Tool+-+Chrome+extension+for+fullscreen+aemcoder+preview
