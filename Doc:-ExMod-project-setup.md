@@ -1,1 +1,0 @@
-Moved to https://wiki.corp.adobe.com/display/MSTeam/Documentation
