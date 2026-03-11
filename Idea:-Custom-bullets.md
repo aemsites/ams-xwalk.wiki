@@ -1,1 +1,0 @@
-https://wiki.corp.adobe.com/display/MSTeam/Idea%3A+RTE+with+icons moved here
