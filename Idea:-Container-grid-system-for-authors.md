@@ -1,1 +1,0 @@
-moved to https://wiki.corp.adobe.com/display/MSTeam/Idea%3A+multi+sections+and+section+grids
